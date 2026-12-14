@@ -1,0 +1,4 @@
+property_category,category_label,market_segment
+RESIDENTIAL,Residential Property,Housing
+COMMERCIAL,Commercial Property,Business
+LAND,Land Property,Investment
